@@ -1,0 +1,8 @@
+files:
+  - main.py
+id: train_img_picker
+name: AI训练图像采集
+version: 1.0.0
+author: cora
+icon: app.png
+desc: No more description...
