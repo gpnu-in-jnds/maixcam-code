@@ -50,7 +50,7 @@ UART_TX_PIN_FUNC: Final[str] = "UART0_TX"
 UART_BAUDRATE: Final[int] = 115200
 UART_ERROR_LOG_INTERVAL_MS: Final[int] = 1000         # 串口异常日志节流间隔
 
-MODEL_PATH: Final[str] = "/root/cora/models/model-321167.maixcam/model_321167.mud"
+MODEL_PATH: Final[str] = "/root/cora/models/model-321293.maixcam/model_321293.mud"
 MODEL_DUAL_BUFF: Final[bool] = True
 
 # --------------------------------------------------------------------------- #
